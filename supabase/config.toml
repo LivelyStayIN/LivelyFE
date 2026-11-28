@@ -1,0 +1,5 @@
+[functions.admob-ssv]
+verify_jwt = false
+
+[functions.razorpay-contact-webhook]
+verify_jwt = false
